@@ -2,4 +2,4 @@ Welcome to the TV_Script_Generation_Udacity_Deep_Learning wiki!
 
 ### Intro To RNNs [video](https://www.youtube.com/watch?v=64HSG6HAfEI), CS231n Lecture 10 - Recurrent Neural Networks, Image Captioning, LSTM [video](https://www.youtube.com/watch?v=iX5V1WpxxkY).
 RNNs are neural networks that accept their own outputs as inputs.
-### Understanding, Deriving and Extending the LSTM [Blog article](http://r2rt.com/written-memories-understanding-deriving-and-extending-the-lstm.html), The Unreasonable Effectiveness of Recurrent Neural Networks [Blog article](http://karpathy.github.io/2015/05/21/rnn-effectiveness/)
+### Understanding, Deriving and Extending the LSTM [Blog article](http://r2rt.com/written-memories-understanding-deriving-and-extending-the-lstm.html), The Unreasonable Effectiveness of Recurrent Neural Networks [Blog article](http://karpathy.github.io/2015/05/21/rnn-effectiveness/), an excellent example [notebook](https://github.com/udacity/deep-learning/blob/master/intro-to-rnns/Anna_KaRNNa.ipynb)
