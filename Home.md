@@ -7,4 +7,6 @@ RNNs are neural networks that accept their own outputs as inputs.
 ### How to generate music with RNN Network [youtube](https://www.youtube.com/watch?v=4DMm5Lhey1U)
 ## Theory
 ### What is Batch Normalization?[github](https://github.com/udacity/deep-learning/blob/master/batch-norm/Batch_Normalization_Lesson.ipynb), example: [github](https://github.com/udacity/deep-learning/blob/master/batch-norm/Batch_Normalization_Solutions.ipynb)
-### embeddings and Word2vec [github](https://github.com/udacity/deep-learning/blob/master/embeddings/Skip-Gram_word2vec.ipynb), 
+### embeddings and Word2vec [github](https://github.com/udacity/deep-learning/blob/master/embeddings/Skip-Gram_word2vec.ipynb)
+### weight-initialization [github](https://github.com/udacity/deep-learning/tree/master/weight-initialization)
+
